@@ -1,12 +1,12 @@
 # LIVE-YT-VideoCropping
 Repository for "Subjective Portrait Region Cropping in Landscape Videos with Temporal Annotation Smoothing" Submit to IEEE Transactions on Image Processing 
 
-This repository contains the LIVE-YouTube Video Cropping Dataset proposed in the paper - ***'Subjective Portrait Region Cropping on Landscape Video Study with Temporal Annotation Smoothing'***. If this work helps in you research, please cite us.
+This repository contains the LIVE-YouTube Video Cropping Dataset proposed in the paper - ***'Subjective Portrait Region Cropping on Landscape Video Study with Temporal Annotation Smoothing'*** ([Here](https://arxiv.org/pdf/2604.24947)). If this work helps in you research, please cite us.
 
 Cheng-Han Lee, Maniratnam Mandal, Neil Birkbeck, Yilin Wang, Balu Adsumilli, Alan C. Bovik, <em>"Subjective Portrait Region Cropping on Landscape Video Study,"</em>
 
 ## LIVE-YT-VideoCropping
-The dataset can be downloaded from [here](https://utexas.app.box.com/s/hylumfu8akjhdgdd4teynsyc6ickwv1j/folder/407721578256). The **'LIVE-YT-VC'** folder has -
+The dataset can be downloaded from [Here](https://utexas.app.box.com/s/hylumfu8akjhdgdd4teynsyc6ickwv1j/folder/407721578256). The **'LIVE-YT-VC'** folder has -
 1. **study_videos** - 1800 videos sampled from LSVQ and YT-UGC, which we use to collect bounding box labels. From each video, we sample 30 frames, and each frame is labeled by a human subject.
  
 2. **video_bbox_labels.csv** - The csv file contains the bounding box labels for each video in the dataset.
@@ -17,7 +17,9 @@ The dataset can be downloaded from [here](https://utexas.app.box.com/s/hylumfu8a
   - <em>frameN</em> - bounding box labels in a dictionary containing four coordinates. Here 'N' is the frame index.
 
 ## LIVE-YT-VideoCropping++
-Coming soon.
+1. [train++.json, 1600 videos](https://drive.google.com/file/d/1MNyDjL-kszQVw5eYID3MjEbM3OyrjCD5/view?usp=sharing)
+2. [test++.json, 200 videos](https://drive.google.com/file/d/1vr7ZPC7TCjyeiUTTzkZC4FUG9ALcq2x5/view?usp=sharing)
+3. [live_yt_vc_++_all.json, 1800 videos](https://drive.google.com/file/d/1aim4KdPCrPfirHkaQGesEuBzbUQCdSbh/view?usp=sharing)
 
 ## Deep Video Reframing Models
 Coming soon.
